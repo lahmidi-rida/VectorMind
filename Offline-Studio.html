@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VectorMind · Document search / local workspace</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.52 "Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}main{width:min(1220px,92%);margin:auto;padding-bottom:40px}header,.line,.actions,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.line{justify-content:space-between}header{padding:21px 0;border-bottom:1px solid var(--rule);margin-bottom:32px}.brand{font-size:23px;letter-spacing:-1px;font-weight:700}.brand svg{width:34px;height:34px}h1,h2,p{margin:0}h1{font-size:clamp(31px,4vw,55px);line-height:1.09;letter-spacing:-.055em}h2{font-size:18px;letter-spacing:-.5px}p{color:var(--muted);margin:7px 0 14px}small,.tag,code{font:12px/1.5 Consolas,monospace;color:var(--muted)}.tag{letter-spacing:.1em;text-transform:uppercase;font-weight:bold;color:var(--accent)}button,input,select{font:inherit;color:inherit;min-width:0;border-radius:8px;border:1px solid var(--rule);background:var(--card);padding:10px 14px}button,select{cursor:pointer}button{font-weight:600;font-size:14px}button:hover,button:focus-visible,input:focus,select:focus{border-color:var(--accent);outline:1px solid var(--accent)}button.active,.primary{background:var(--accent);color:var(--on);border-color:transparent}button:disabled{opacity:.5;cursor:default}input[type=range]{accent-color:var(--accent);padding:0;width:100%;margin:12px 0}input[type=search]{flex:1;min-width:130px}.actions{gap:8px}.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;margin:22px 0}.grid>*{min-width:0}.box{padding:23px;background:var(--card);border:1px solid var(--rule);border-radius:15px;min-width:0}.viz{display:block;width:100%;height:auto}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap;font:14px Consolas,monospace}td,th{padding:13px 12px;border-bottom:1px solid var(--rule)}th{font-size:12px;color:var(--muted)}.scroll{overflow:auto;max-height:350px;margin-top:14px}td:first-child{color:var(--accent)}.big{font-size:32px;letter-spacing:-1px;font-weight:600}.sep{border-top:1px solid var(--rule);padding-top:16px;margin-top:16px}label{display:block;color:var(--muted);font-size:13px}label input,label select{display:block;width:100%;color:var(--ink);margin-top:6px}strong{color:var(--accent)}.wrap{overflow-wrap:anywhere}footer{margin-top:20px;font-size:13px;color:var(--muted)}
+@media(max-width:800px){.grid{grid-template-columns:1fr;gap:14px}.box{padding:16px}header{margin-bottom:24px}.brand{font-size:21px}button,select{padding:10px;font-size:13px}input{font-size:16px}.tag{font-size:11px}.actions{gap:6px}main{width:93%}header small{display:none}}
+:root{--bg:#f4f3ef;--ink:#242139;--rule:#dedce6;--muted:#656278;--accent:#5840c6;--on:white;--card:#fff}
+.hero{padding:30px;background:#271e50;color:white;border-radius:18px;position:relative;overflow:hidden}.hero h1{font:normal clamp(34px,4.4vw,58px)/1.1 Georgia,serif;letter-spacing:-.04em;margin-bottom:22px}.hero>*{position:relative}.hero svg{position:absolute;right:-80px;top:-65px;width:620px;opacity:.68}.hero input{color:#221c36;border:0;padding:16px}.hero form{max-width:770px;background:white;border-radius:12px;padding:6px}.hero .primary{padding:14px 20px}.hero .suggest{margin-top:15px}.suggest button{background:#ffffff12;border:1px solid #ffffff50;color:white;font-weight:400}.grid{grid-template-columns:1fr 1.15fr}.hit{text-align:left;width:100%;padding:17px 14px;margin-top:9px;border-radius:10px;font-size:16px}.hit.selected{background:#efedff;border-color:#9785f1}.hit span{font-size:13px;font-weight:400;color:var(--muted)}.meter{display:block;height:4px;background:#e3dfef;margin-top:12px;border-radius:4px}.meter i{display:block;height:100%;background:#7963de;border-radius:4px}mark{color:inherit;background:#f8e48e;padding:0 1px}.passage{font:22px/1.65 Georgia,serif;margin:23px 0;white-space:pre-wrap;max-height:390px;overflow:auto}.file{display:none}#reader h2{font-size:26px;margin-top:10px}#hits{max-height:570px;overflow:auto;padding:2px}@media(max-width:800px){.grid{grid-template-columns:1fr}.hero{padding:20px 14px}.hero input{padding:12px 6px}.hero .primary{padding:11px}.passage{font-size:19px}}
+</style><main><header><div class="brand"><svg viewBox="0 0 40 40" fill="#5941cb"><path d="M0 6h10l10 21L30 6h10L25 36H15Z"/><path d="M14 6h12l-6 13Z"/></svg> VectorMind</div><small>Document search / local workspace</small><button id="export">Export CSV ↓</button></header>
+<div class="hero"><svg viewBox="0 0 600 380" id="waves" aria-hidden="true"></svg><h1>Search your documents</h1>
+<form id="search" class="actions"><input type="search" id="q" value="replica crash recovery" aria-label="Search documents" placeholder="Search by keyword"><button class="primary">Search</button></form>
+<div class="actions suggest" id="examples"><button>snapshot replay</button><button>quorum</button><button>failed deployment</button><button>market orders</button></div></div>
+<div class="grid"><div><div class="line"><h2 id="count"></h2><select id="method" aria-label="Ranking method"><option>BM25</option><option>Cosine</option><option>Rank fusion</option><option>Original run</option></select></div><div id="hits"></div></div>
+<div class="box wrap" id="reader"></div></div>
+<div class="box"><div class="line"><div><h2 id="library"></h2><small>Plain text and Markdown · up to 1 MB per file · session only</small></div><div class="actions"><input class="file" type="file" id="files" multiple accept=".txt,.md"><button id="add">+ Add files</button><button id="reset">Reset</button></div></div><p id="note" role="status"></p></div>
+<footer>Search runs on this device. Each imported file is one passage. Original run shows the six saved scores in their original order. Use the Python studio for PDF ingestion and model-based search.</footer>
+</main><script>
+"use strict"
+const $=id=>document.getElementById(id), [metrics,series,cols,rows]=[{"Chunks": 6, "Hits": 6, "Best score": 0.4629}, {"Relevance": [0.4629, 0.3492, 0.1482, 0.0797, 0.035, 0.0372]}, ["Score", "Source", "Page", "Word offset", "Evidence"], [[0.4629, "recovery.md", 1, 0, "Replica crash recovery starts with a durable log. After a crash, the replica can recover its last snapshot and replay committed entries in order. A recovering node should catch up before serving reads."], [0.3492, "rollout.md", 1, 0, "After a failed deployment the controller can recover by removing the canary. A readiness gate keeps traffic away from a replica until startup finishes."], [0.1482, "quorum.md", 1, 0, "Replication copies a write across nodes. A majority quorum intersects every other majority, so a new proposer can discover previously accepted values. Replication alone does not replace backups."], [0.0797, "checkpoints.md", 1, 0, "A checkpoint bounds the amount of log replay needed for recovery. A consistent snapshot identifies the final included log position."], [0.035, "fees.md", 1, 0, "\u4ea4\u6613\u8d39\u7528\u3002Swaps pay a fee in the input asset. Integer division rounds the output down. A minimum output protects the trader against a worse execution price."], [0.0372, "orders.md", 1, 0, "Market orders consume resting liquidity in price and time order. A partially filled maker keeps its place in the queue. Unfilled market volume expires."]]]
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const fmt=n=>n.toLocaleString('en-US')
+function table(head,data){return '<table><thead><tr>'+head.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+data.map(r=>'<tr>'+r.map(x=>'<td>'+esc(x??'—')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+let output=()=>[cols,...rows]
+$('export').onclick=()=>{
+ const text=output().map(r=>r.map(x=>{let s=String(x??'');if(typeof x==='string'&&/^\s*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}).join(',')).join('\r\n')
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/csv'}));a.download='VectorMind.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+$('waves').innerHTML=Array.from({length:44},(_,i)=>'<path fill="none" stroke="#ac9bff" stroke-width="1.2" d="M0 '+(40+i*6)+' C240 '+(370+i*3)+' 285 '+(-130+i*10)+' 600 '+(190-i*4)+'"/>').join('')
+const words=s=>s.toLowerCase().match(/[\u3400-\u9fff]|[\p{L}\p{N}]+/gu)||[]
+function counts(a){const m=new Map();for(const t of a)m.set(t,(m.get(t)||0)+1);return m}
+const doc=r=>{let tokens=words(r[4]);return {r,f:counts(tokens),len:tokens.length}}
+let docs=rows.map(doc),results=[],terms=[],picked=0
+function rank(query,method){
+ if(method==='Original run')return rows.map(r=>({r,score:r[0],matches:[]}))
+ const q=counts(words(query)),avg=docs.reduce((a,d)=>a+d.len,0)/docs.length||1
+ const df=new Map([...q.keys()].map(t=>[t,docs.filter(d=>d.f.has(t)).length]))
+ const norm=m=>Math.sqrt([...m.values()].reduce((a,b)=>a+b*b,0))
+ let hits=docs.map(({r,f,len})=>{
+  let bm=0,dot=0,matches=[]
+  for(let [t,n] of q){
+   let v=f.get(t)||0;if(!v)continue
+   matches.push(t);dot+=n*v;bm+=Math.log((docs.length+1)/(df.get(t)+.5))*v*2.5/(v+1.5*(.25+.75*len/avg))
+  }
+  return {r,bm,cos:dot/(norm(q)*norm(f)||1),matches}
+ }).filter(d=>d.matches.length||!q.size)
+ for(const k of ['bm','cos'])[...hits].sort((a,b)=>b[k]-a[k]).forEach((d,i)=>d[k+'Rank']=i+1)
+ for(const d of hits)d.score=!q.size?0:method==='BM25'?d.bm:method==='Cosine'?d.cos:1/(60+d.bmRank)+1/(60+d.cosRank)
+ return hits.sort((a,b)=>b.score-a.score)
+}
+function choose(i){
+ picked=i
+ const d=results[i]
+ $('hits').innerHTML=results.map(({r,score},j)=>'<button class="hit '+(i===j?'selected':'')+'" data-id="'+j+'"><div class="line wrap">'+esc(r[1])+'<strong>'+score.toFixed(4)+'</strong></div><span>'+esc(r[4].slice(0,66))+'…</span><b class="meter"><i style="width:'+100*score/(results[0].score||1)+'%"></i></b></button>').join('')||'<p>No matching terms. Try another phrase or clear the search.</p>'
+ if(!d){$('reader').innerHTML='<h2>No evidence found</h2><p>Search a different topic or add a relevant document.</p>';return}
+ const passage=d.r[4].split(/([\u3400-\u9fff]|[\p{L}\p{N}]+)/gu).map(s=>d.matches.includes(s.toLowerCase())?'<mark>'+esc(s)+'</mark>':esc(s)).join('')
+ $('reader').innerHTML='<div class="line"><span class="tag">Source passage</span><small>Page '+d.r[2]+' · offset '+d.r[3]+'</small></div><h2>'+esc(d.r[1])+'</h2><div class="passage">'+passage+'</div><div class="sep"><b>'+esc($('method').value)+' · '+d.score.toFixed(4)+'</b><p>'+ (d.matches.length?'Matched '+esc(d.matches.join(', '))+'<br>BM25 rank '+d.bmRank+' · Cosine rank '+d.cosRank:'')+'</p></div>'
+}
+function search(){
+ results=rank($('q').value,$('method').value)
+ $('library').textContent=docs.length+' documents'
+ $('count').textContent=results.length+' results'
+ choose(0)
+}
+$('hits').onclick=e=>{const b=e.target.closest('button');if(b){choose(+b.dataset.id);if(innerWidth<800)$('reader').scrollIntoView({block:'start'})}}
+function run(){if($('method').value==='Original run')$('method').value='BM25';search()}
+$('search').onsubmit=e=>{e.preventDefault();run()}
+$('method').onchange=search
+$('examples').onclick=e=>{if(e.target.tagName==='BUTTON'){$('q').value=e.target.textContent;run()}}
+$('q').onsearch=run
+$('add').onclick=()=>$('files').click()
+$('files').onchange=async e=>{
+ let n=0
+ for(const f of e.target.files){
+  if(f.size>1000000||!/[.](txt|md)$/i.test(f.name)||docs.length>=36)continue
+  docs.push(doc([0,f.name,1,0,await f.text()]));n++
+ }
+ $('note').textContent=n+' files added, '+(e.target.files.length-n)+' skipped. Limit 30 added files.'
+ e.target.value='';$('q').value='';run()
+}
+$('reset').onclick=()=>{docs=rows.map(doc);$('q').value='replica crash recovery';$('note').textContent='';$('method').value='BM25';search()}
+output=()=>[cols,...results.map(d=>[d.score,...d.r.slice(1)])]
+search()
+
+</script></html>

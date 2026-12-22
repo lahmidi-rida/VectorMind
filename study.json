@@ -1,0 +1,510 @@
+{
+  "bm25": {
+    "top1": 12,
+    "mrr": 0.766,
+    "rejected_unknown": 2,
+    "details": [
+      {
+        "query": "replay committed entries after crash",
+        "expected": "recovery.md",
+        "top": "recovery.md",
+        "rank": 1
+      },
+      {
+        "query": "restoring the last snapshot before serving reads",
+        "expected": "recovery.md",
+        "top": "recovery.md",
+        "rank": 1
+      },
+      {
+        "query": "consistent snapshot log position",
+        "expected": "checkpoints.md",
+        "top": "checkpoints.md",
+        "rank": 1
+      },
+      {
+        "query": "bound the amount of log replay",
+        "expected": "checkpoints.md",
+        "top": "checkpoints.md",
+        "rank": 1
+      },
+      {
+        "query": "majority intersection",
+        "expected": "quorum.md",
+        "top": "quorum.md",
+        "rank": 1
+      },
+      {
+        "query": "how are accepted values discovered",
+        "expected": "quorum.md",
+        "top": "quorum.md",
+        "rank": 1
+      },
+      {
+        "query": "failed deployment canary",
+        "expected": "rollout.md",
+        "top": "rollout.md",
+        "rank": 1
+      },
+      {
+        "query": "avoid traffic before startup finishes",
+        "expected": "rollout.md",
+        "top": "rollout.md",
+        "rank": 1
+      },
+      {
+        "query": "partially filled maker queue",
+        "expected": "orders.md",
+        "top": "orders.md",
+        "rank": 1
+      },
+      {
+        "query": "unfilled market volume",
+        "expected": "orders.md",
+        "top": "orders.md",
+        "rank": 1
+      },
+      {
+        "query": "\u4ea4\u6613\u8d39\u7528",
+        "expected": "fees.md",
+        "top": "fees.md",
+        "rank": 1
+      },
+      {
+        "query": "minimum output price protection",
+        "expected": "fees.md",
+        "top": "fees.md",
+        "rank": 1
+      },
+      {
+        "query": "How do I restart a broken database copy?",
+        "expected": "recovery.md",
+        "top": "rollout.md",
+        "rank": 4
+      },
+      {
+        "query": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+        "expected": "recovery.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+        "expected": "orders.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "prevent requests reaching an unready service",
+        "expected": "rollout.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "solar eclipse",
+        "expected": null,
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "penguin habitat",
+        "expected": null,
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "quorum penguin habitat temperature",
+        "expected": null,
+        "top": "quorum.md",
+        "rank": null
+      },
+      {
+        "query": "lunar traffic astronomy weather",
+        "expected": null,
+        "top": "rollout.md",
+        "rank": null
+      }
+    ]
+  },
+  "cosine": {
+    "top1": 12,
+    "mrr": 0.766,
+    "rejected_unknown": 2,
+    "details": [
+      {
+        "query": "replay committed entries after crash",
+        "expected": "recovery.md",
+        "top": "recovery.md",
+        "rank": 1
+      },
+      {
+        "query": "restoring the last snapshot before serving reads",
+        "expected": "recovery.md",
+        "top": "recovery.md",
+        "rank": 1
+      },
+      {
+        "query": "consistent snapshot log position",
+        "expected": "checkpoints.md",
+        "top": "checkpoints.md",
+        "rank": 1
+      },
+      {
+        "query": "bound the amount of log replay",
+        "expected": "checkpoints.md",
+        "top": "checkpoints.md",
+        "rank": 1
+      },
+      {
+        "query": "majority intersection",
+        "expected": "quorum.md",
+        "top": "quorum.md",
+        "rank": 1
+      },
+      {
+        "query": "how are accepted values discovered",
+        "expected": "quorum.md",
+        "top": "quorum.md",
+        "rank": 1
+      },
+      {
+        "query": "failed deployment canary",
+        "expected": "rollout.md",
+        "top": "rollout.md",
+        "rank": 1
+      },
+      {
+        "query": "avoid traffic before startup finishes",
+        "expected": "rollout.md",
+        "top": "rollout.md",
+        "rank": 1
+      },
+      {
+        "query": "partially filled maker queue",
+        "expected": "orders.md",
+        "top": "orders.md",
+        "rank": 1
+      },
+      {
+        "query": "unfilled market volume",
+        "expected": "orders.md",
+        "top": "orders.md",
+        "rank": 1
+      },
+      {
+        "query": "\u4ea4\u6613\u8d39\u7528",
+        "expected": "fees.md",
+        "top": "fees.md",
+        "rank": 1
+      },
+      {
+        "query": "minimum output price protection",
+        "expected": "fees.md",
+        "top": "fees.md",
+        "rank": 1
+      },
+      {
+        "query": "How do I restart a broken database copy?",
+        "expected": "recovery.md",
+        "top": "rollout.md",
+        "rank": 4
+      },
+      {
+        "query": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+        "expected": "recovery.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+        "expected": "orders.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "prevent requests reaching an unready service",
+        "expected": "rollout.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "solar eclipse",
+        "expected": null,
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "penguin habitat",
+        "expected": null,
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "quorum penguin habitat temperature",
+        "expected": null,
+        "top": "quorum.md",
+        "rank": null
+      },
+      {
+        "query": "lunar traffic astronomy weather",
+        "expected": null,
+        "top": "rollout.md",
+        "rank": null
+      }
+    ]
+  },
+  "fusion": {
+    "top1": 12,
+    "mrr": 0.766,
+    "rejected_unknown": 2,
+    "details": [
+      {
+        "query": "replay committed entries after crash",
+        "expected": "recovery.md",
+        "top": "recovery.md",
+        "rank": 1
+      },
+      {
+        "query": "restoring the last snapshot before serving reads",
+        "expected": "recovery.md",
+        "top": "recovery.md",
+        "rank": 1
+      },
+      {
+        "query": "consistent snapshot log position",
+        "expected": "checkpoints.md",
+        "top": "checkpoints.md",
+        "rank": 1
+      },
+      {
+        "query": "bound the amount of log replay",
+        "expected": "checkpoints.md",
+        "top": "checkpoints.md",
+        "rank": 1
+      },
+      {
+        "query": "majority intersection",
+        "expected": "quorum.md",
+        "top": "quorum.md",
+        "rank": 1
+      },
+      {
+        "query": "how are accepted values discovered",
+        "expected": "quorum.md",
+        "top": "quorum.md",
+        "rank": 1
+      },
+      {
+        "query": "failed deployment canary",
+        "expected": "rollout.md",
+        "top": "rollout.md",
+        "rank": 1
+      },
+      {
+        "query": "avoid traffic before startup finishes",
+        "expected": "rollout.md",
+        "top": "rollout.md",
+        "rank": 1
+      },
+      {
+        "query": "partially filled maker queue",
+        "expected": "orders.md",
+        "top": "orders.md",
+        "rank": 1
+      },
+      {
+        "query": "unfilled market volume",
+        "expected": "orders.md",
+        "top": "orders.md",
+        "rank": 1
+      },
+      {
+        "query": "\u4ea4\u6613\u8d39\u7528",
+        "expected": "fees.md",
+        "top": "fees.md",
+        "rank": 1
+      },
+      {
+        "query": "minimum output price protection",
+        "expected": "fees.md",
+        "top": "fees.md",
+        "rank": 1
+      },
+      {
+        "query": "How do I restart a broken database copy?",
+        "expected": "recovery.md",
+        "top": "rollout.md",
+        "rank": 4
+      },
+      {
+        "query": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+        "expected": "recovery.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+        "expected": "orders.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "prevent requests reaching an unready service",
+        "expected": "rollout.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "solar eclipse",
+        "expected": null,
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "penguin habitat",
+        "expected": null,
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "quorum penguin habitat temperature",
+        "expected": null,
+        "top": "quorum.md",
+        "rank": null
+      },
+      {
+        "query": "lunar traffic astronomy weather",
+        "expected": null,
+        "top": "rollout.md",
+        "rank": null
+      }
+    ]
+  },
+  "filtered": {
+    "top1": 12,
+    "mrr": 0.75,
+    "rejected_unknown": 4,
+    "details": [
+      {
+        "query": "replay committed entries after crash",
+        "expected": "recovery.md",
+        "top": "recovery.md",
+        "rank": 1
+      },
+      {
+        "query": "restoring the last snapshot before serving reads",
+        "expected": "recovery.md",
+        "top": "recovery.md",
+        "rank": 1
+      },
+      {
+        "query": "consistent snapshot log position",
+        "expected": "checkpoints.md",
+        "top": "checkpoints.md",
+        "rank": 1
+      },
+      {
+        "query": "bound the amount of log replay",
+        "expected": "checkpoints.md",
+        "top": "checkpoints.md",
+        "rank": 1
+      },
+      {
+        "query": "majority intersection",
+        "expected": "quorum.md",
+        "top": "quorum.md",
+        "rank": 1
+      },
+      {
+        "query": "how are accepted values discovered",
+        "expected": "quorum.md",
+        "top": "quorum.md",
+        "rank": 1
+      },
+      {
+        "query": "failed deployment canary",
+        "expected": "rollout.md",
+        "top": "rollout.md",
+        "rank": 1
+      },
+      {
+        "query": "avoid traffic before startup finishes",
+        "expected": "rollout.md",
+        "top": "rollout.md",
+        "rank": 1
+      },
+      {
+        "query": "partially filled maker queue",
+        "expected": "orders.md",
+        "top": "orders.md",
+        "rank": 1
+      },
+      {
+        "query": "unfilled market volume",
+        "expected": "orders.md",
+        "top": "orders.md",
+        "rank": 1
+      },
+      {
+        "query": "\u4ea4\u6613\u8d39\u7528",
+        "expected": "fees.md",
+        "top": "fees.md",
+        "rank": 1
+      },
+      {
+        "query": "minimum output price protection",
+        "expected": "fees.md",
+        "top": "fees.md",
+        "rank": 1
+      },
+      {
+        "query": "How do I restart a broken database copy?",
+        "expected": "recovery.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+        "expected": "recovery.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+        "expected": "orders.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "prevent requests reaching an unready service",
+        "expected": "rollout.md",
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "solar eclipse",
+        "expected": null,
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "penguin habitat",
+        "expected": null,
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "quorum penguin habitat temperature",
+        "expected": null,
+        "top": null,
+        "rank": null
+      },
+      {
+        "query": "lunar traffic astronomy weather",
+        "expected": null,
+        "top": null,
+        "rank": null
+      }
+    ]
+  }
+}

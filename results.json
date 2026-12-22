@@ -1,0 +1,148 @@
+{
+  "cases": [
+    [
+      "replay committed entries after crash",
+      "recovery.md"
+    ],
+    [
+      "restoring the last snapshot before serving reads",
+      "recovery.md"
+    ],
+    [
+      "consistent snapshot log position",
+      "checkpoints.md"
+    ],
+    [
+      "bound the amount of log replay",
+      "checkpoints.md"
+    ],
+    [
+      "majority intersection",
+      "quorum.md"
+    ],
+    [
+      "how are accepted values discovered",
+      "quorum.md"
+    ],
+    [
+      "failed deployment canary",
+      "rollout.md"
+    ],
+    [
+      "avoid traffic before startup finishes",
+      "rollout.md"
+    ],
+    [
+      "partially filled maker queue",
+      "orders.md"
+    ],
+    [
+      "unfilled market volume",
+      "orders.md"
+    ],
+    [
+      "\u4ea4\u6613\u8d39\u7528",
+      "fees.md"
+    ],
+    [
+      "minimum output price protection",
+      "fees.md"
+    ],
+    [
+      "How do I restart a broken database copy?",
+      "recovery.md"
+    ],
+    [
+      "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+      "recovery.md"
+    ],
+    [
+      "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+      "orders.md"
+    ],
+    [
+      "prevent requests reaching an unready service",
+      "rollout.md"
+    ]
+  ],
+  "results": [
+    {
+      "method": "bm25",
+      "top1": 0.75,
+      "hit3": 0.75,
+      "mrr": 0.75,
+      "ms": 0.0063,
+      "build_ms": 0.601,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "cosine",
+      "top1": 0.75,
+      "hit3": 0.75,
+      "mrr": 0.75,
+      "ms": 0.0082,
+      "build_ms": 0.172,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": "original",
+      "top1": 0.875,
+      "hit3": 0.9375,
+      "mrr": 0.8958333333333334,
+      "ms": 0.8738,
+      "build_ms": 1304.449,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        3
+      ]
+    }
+  ]
+}

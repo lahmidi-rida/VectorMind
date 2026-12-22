@@ -1,0 +1,2528 @@
+{
+  "bm25": [
+    {
+      "minimum": 0,
+      "correct": 12,
+      "missed": 3,
+      "rejected": 1,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 0.25,
+      "correct": 12,
+      "missed": 4,
+      "rejected": 1,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 0.5,
+      "correct": 11,
+      "missed": 5,
+      "rejected": 6,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 0.75,
+      "correct": 9,
+      "missed": 7,
+      "rejected": 15,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 1,
+      "correct": 6,
+      "missed": 10,
+      "rejected": 16,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": null
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": null
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    }
+  ],
+  "cosine": [
+    {
+      "minimum": 0,
+      "correct": 12,
+      "missed": 3,
+      "rejected": 1,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 0.25,
+      "correct": 12,
+      "missed": 4,
+      "rejected": 1,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 0.5,
+      "correct": 11,
+      "missed": 5,
+      "rejected": 6,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 0.75,
+      "correct": 9,
+      "missed": 7,
+      "rejected": 15,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 1,
+      "correct": 6,
+      "missed": 10,
+      "rejected": 16,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": null
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": null
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    }
+  ],
+  "original": [
+    {
+      "minimum": 0,
+      "correct": 14,
+      "missed": 1,
+      "rejected": 1,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 0.25,
+      "correct": 12,
+      "missed": 4,
+      "rejected": 1,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 0.5,
+      "correct": 11,
+      "missed": 5,
+      "rejected": 6,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": "quorum.md"
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": "rollout.md"
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": "quorum.md"
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": "orders.md"
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 0.75,
+      "correct": 9,
+      "missed": 7,
+      "rejected": 15,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": "fees.md"
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    },
+    {
+      "minimum": 1,
+      "correct": 6,
+      "missed": 10,
+      "rejected": 16,
+      "rows": [
+        {
+          "question": "replay committed entries after crash",
+          "expected": "recovery.md",
+          "top": "recovery.md"
+        },
+        {
+          "question": "restoring the last snapshot before serving reads",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "consistent snapshot log position",
+          "expected": "checkpoints.md",
+          "top": "checkpoints.md"
+        },
+        {
+          "question": "bound the amount of log replay",
+          "expected": "checkpoints.md",
+          "top": null
+        },
+        {
+          "question": "majority intersection",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "how are accepted values discovered",
+          "expected": "quorum.md",
+          "top": null
+        },
+        {
+          "question": "failed deployment canary",
+          "expected": "rollout.md",
+          "top": "rollout.md"
+        },
+        {
+          "question": "avoid traffic before startup finishes",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "partially filled maker queue",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "unfilled market volume",
+          "expected": "orders.md",
+          "top": "orders.md"
+        },
+        {
+          "question": "\u4ea4\u6613\u8d39\u7528",
+          "expected": "fees.md",
+          "top": "fees.md"
+        },
+        {
+          "question": "minimum output price protection",
+          "expected": "fees.md",
+          "top": null
+        },
+        {
+          "question": "How do I restart a broken database copy?",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "\u5982\u4f55\u6062\u590d\u5d29\u6e83\u7684\u526f\u672c",
+          "expected": "recovery.md",
+          "top": null
+        },
+        {
+          "question": "Que devient un ordre au march\u00e9 non ex\u00e9cut\u00e9 ?",
+          "expected": "orders.md",
+          "top": null
+        },
+        {
+          "question": "prevent requests reaching an unready service",
+          "expected": "rollout.md",
+          "top": null
+        },
+        {
+          "question": "quorum election timeout milliseconds",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "checkpoint compression algorithm",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replay log encryption keys",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "canary deployment percentage",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market order cancellation deadline",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "input asset fee percentage",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "replica startup memory limit",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "snapshot file format",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how much does replication cost",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "traffic volume by city",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "minimum output tax rate",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "how many nodes failed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "majority quorum size for seven nodes",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "log replay speed",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "market orders per second",
+          "expected": null,
+          "top": null
+        },
+        {
+          "question": "solar eclipse",
+          "expected": null,
+          "top": null
+        }
+      ]
+    }
+  ]
+}
