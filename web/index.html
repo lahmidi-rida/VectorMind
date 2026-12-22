@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VectorMind · Retrieval studio</title><link rel="stylesheet" href="/style.css"></head>
+<body><aside><div class="brand"><svg width="32" height="32" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3"><path d="M2 6 18 33 34 6M10 6 18 20 26 6M16 6H20"/></svg>VectorMind</div>
+<nav><button data-view="search" class="on">Search</button><button data-view="library">Documents</button><button data-view="lab">Benchmarks</button></nav>
+<div class="bottom"><small>WORKSPACE</small><p id="counts">Connecting…</p><button id="theme">◐ &nbsp; Theme</button></div></aside>
+<main><header><span>Research workspace &nbsp; / &nbsp; <b id="crumb">Search</b></span><span class="badge">● &nbsp; Local storage</span></header>
+<article><section id="search"><small>01 &nbsp; / &nbsp; RETRIEVAL</small>
+<h1>Ask your documents.</h1><p>Find passages and trace each result back to its source.</p>
+<details class="card"><summary>Compare documents · choose up to three</summary><div id="sources"></div><p>No selection searches the full collection. Scores are local to each selected document.</p></details>
+<div class="row"><b>Conversation</b><button id="clear">Clear history</button></div><div id="thread"></div>
+<form id="ask" class="card"><textarea required maxlength="600" id="q" aria-label="Question" placeholder="How does a replica recover after a crash?"></textarea>
+<div class="row"><label for="minimum">Minimum term overlap</label>
+<select id="minimum"><option value="0">Off</option><option value=".25">25%</option><option value=".5">50%</option><option value=".75">75%</option><option value="1">100%</option></select></div>
+<p>Higher thresholds can hide paraphrases. Overlap counts distinct terms, including common words.</p>
+<div class="row"><select aria-label="Retrieval method" id="method"></select><label><input type="checkbox" id="rag"> Ask Ollama</label><button class="primary">Search ↗</button></div></form>
+<div id="examples"><button>Replica crash recovery</button><button>Majority quorum</button><button>交易费用</button></div>
+<div id="results" aria-live="polite"></div></section>
+<section id="library" hidden><small>02 &nbsp; / &nbsp; COLLECTION</small><h1>Documents</h1>
+<p>PDF, TXT or Markdown · 5 MiB per file. Extracted text stays in local SQLite.</p><label id="drop" class="card">＋ &nbsp; Choose or drop a document<input type="file" id="file" accept=".pdf,.txt,.md"></label><div id="documents"></div></section>
+<section id="lab" hidden><small>03 &nbsp; / &nbsp; EVALUATION</small><h1>Retrieval lab</h1>
+<p>16 labeled questions · 6 bundled notes · Your uploads are excluded.</p>
+<div class="row"><label id="extra" hidden><input type="checkbox" id="dense"> Include multilingual model</label><button class="primary" id="run">Run comparison ↗</button></div>
+<div id="charts"></div><div id="explorer"></div></section>
+<p id="status" role="status"></p></article></main><script type="module" src="/app.js"></script></body></html>
