@@ -1,0 +1,1 @@
+Replica crash recovery starts with a durable log. After a crash, the replica can recover its last snapshot and replay committed entries in order. A recovering node should catch up before serving reads.
